@@ -3,7 +3,7 @@
 
   <h1>Google Antigravity for Linux (Flatpak)</h1>
 
-  <p>Flatpak packaging and a software repository for Google's Antigravity IDE.</p>
+  <p>Flatpak packaging and a software repository for Google's Antigravity.</p>
 
   <p>
     <a href="https://github.com/jhuang6451/antigravity-flatpak/actions/workflows/build-and-deploy.yml"><img src="https://img.shields.io/github/actions/workflow/status/jhuang6451/antigravity-flatpak/build-and-deploy.yml?branch=master&label=build&labelColor=1f1f1f&color=0b57d0" alt="Build status" /></a>

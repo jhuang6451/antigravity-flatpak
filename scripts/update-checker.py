@@ -135,7 +135,7 @@ def update_metainfo(new_version, release_date=None):
     new_release_tag = (
         f'    <release version="{new_version}" date="{release_date}">\n'
         f'      <description>\n'
-        f'        <p>Upstream Antigravity IDE version {new_version}.</p>\n'
+        f'        <p>Upstream Antigravity version {new_version}.</p>\n'
         f'      </description>\n'
         f'    </release>'
     )

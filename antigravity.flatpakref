@@ -2,7 +2,7 @@
 Name=com.google.Antigravity
 Branch=stable
 Title=Antigravity
-Comment=Google Antigravity IDE
+Comment=Google Antigravity
 Icon=https://jhuang6451.github.io/antigravity-flatpak/icons/com.google.Antigravity.png
 Url=https://jhuang6451.github.io/antigravity-flatpak/repo
 IsRuntime=false

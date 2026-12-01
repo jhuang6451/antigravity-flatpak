@@ -2,7 +2,7 @@
 Title=Antigravity Flatpak Repository
 Url=https://jhuang6451.github.io/antigravity-flatpak/repo
 Homepage=https://github.com/jhuang6451/antigravity-flatpak
-Comment=Unofficial Antigravity IDE Flatpak repository
-Description=Unofficial Flatpak packaging of Google Antigravity IDE.
+Comment=Unofficial Antigravity Flatpak repository
+Description=Unofficial Flatpak packaging of Google Antigravity.
 Icon=https://jhuang6451.github.io/antigravity-flatpak/icons/com.google.Antigravity.png
 gpg-verify=false

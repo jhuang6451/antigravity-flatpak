@@ -27,7 +27,7 @@ Chromium's setuid `chrome-sandbox` cannot work in an unprivileged Flatpak. `zypa
 
 `resources/bin/webm_encoder` is an ELF binary whose interpreter path points at Google's internal toolchain: `/usr/grte/v5/lib64/ld-linux-x86-64.so.2`. That path does not exist on ordinary systems, so the encoder fails to start with `No such file or directory` and screen recording does not work.
 
-The build replaces the interpreter string in place with `/lib64/ld-linux-x86-64.so.2`, padded with NUL bytes to the original length so no offsets in the file move. If a future upstream version changes or removes the string, the build prints a warning and continues. Check the build log after each upstream update.
+The build replaces the interpreter string in place with `/lib64/ld-linux-x86-64.so.2`, padded with NUL bytes to the original length so no offsets in the file move. Starting around upstream 2.33.0, `webm_encoder` was removed from the tarball; if the binary or interpreter string is absent, the build prints a message and skips the patch. Check the build log after each upstream update.
 
 ### Launcher
 

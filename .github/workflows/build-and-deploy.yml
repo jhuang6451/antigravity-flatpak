@@ -191,9 +191,9 @@ jobs:
         run: |
           TAG="v${APP_VERSION}"
           cat > notes.md <<EOF
-          ## Antigravity IDE v${APP_VERSION}
+          ## Antigravity v${APP_VERSION}
 
-          Unofficial Flatpak build of Google Antigravity IDE.
+          Unofficial Flatpak build of Google Antigravity.
 
           ### Install from the repository (receives updates)
           \`\`\`bash
@@ -219,7 +219,7 @@ jobs:
           gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
           gh release create "$TAG" \
             --target "$GITHUB_SHA" \
-            --title "Antigravity IDE v${APP_VERSION}" \
+            --title "Antigravity v${APP_VERSION}" \
             --notes-file notes.md \
             com.google.Antigravity.flatpak \
             ostree-repo.tar.gz \

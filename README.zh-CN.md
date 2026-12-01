@@ -3,7 +3,7 @@
 
   <h1>Google Antigravity for Linux (Flatpak)</h1>
 
-  <p>Google Antigravity IDE 的 Flatpak 打包与软件源。</p>
+  <p>Google Antigravity 的 Flatpak 打包与软件源。</p>
 
   <p><a href="README.md">English</a> · 简体中文</p>
 

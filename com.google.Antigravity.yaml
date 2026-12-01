@@ -58,22 +58,29 @@ modules:
       # Ensure executable permissions on all binaries
       - chmod +x /app/antigravity/antigravity
       - chmod +x /app/antigravity/chrome_crashpad_handler
-      - chmod +x /app/antigravity/resources/bin/*
+      - |
+        if [ -d /app/antigravity/resources/bin ]; then
+          find /app/antigravity/resources/bin -maxdepth 1 -type f -exec chmod +x {} +
+        fi
 
       # Fix webm_encoder ELF interpreter from Google GRTE path (/usr/grte/v5/lib64/ld-linux-x86-64.so.2)
-      # to standard Linux ld-linux loader (/lib64/ld-linux-x86-64.so.2)
+      # to standard Linux ld-linux loader (/lib64/ld-linux-x86-64.so.2) when present
       - |
         python3 -c '
+        import os
         path = "/app/antigravity/resources/bin/webm_encoder"
-        with open(path, "rb") as f:
-            data = f.read()
-        old = b"/usr/grte/v5/lib64/ld-linux-x86-64.so.2\0"
-        new = b"/lib64/ld-linux-x86-64.so.2\0" + b"\0" * (len(old) - len(b"/lib64/ld-linux-x86-64.so.2\0"))
-        if old in data:
-            with open(path, "wb") as f:
-                f.write(data.replace(old, new, 1))
+        if not os.path.exists(path):
+            print("INFO: webm_encoder not present; patch skipped")
         else:
-            print("WARNING: webm_encoder interpreter string not found; patch skipped")
+            with open(path, "rb") as f:
+                data = f.read()
+            old = b"/usr/grte/v5/lib64/ld-linux-x86-64.so.2\0"
+            new = b"/lib64/ld-linux-x86-64.so.2\0" + b"\0" * (len(old) - len(b"/lib64/ld-linux-x86-64.so.2\0"))
+            if old in data:
+                with open(path, "wb") as f:
+                    f.write(data.replace(old, new, 1))
+            else:
+                print("WARNING: webm_encoder interpreter string not found; patch skipped")
         '
 
       # Install wrapper launcher script
