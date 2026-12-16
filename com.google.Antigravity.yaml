@@ -101,8 +101,8 @@ modules:
 
     sources:
       - type: archive
-        url: https://storage.googleapis.com/antigravity-public/antigravity-hub/2.40.1-4785096906113024/linux-x64/Antigravity.tar.gz
-        sha256: a899b95a454edb10382a2914cbe57767b2d97aa4232e7c8ad9d9dfcb995e3dcc
+        url: https://storage.googleapis.com/antigravity-public/antigravity-hub/2.41.1-6030960702128128/linux-x64/Antigravity.tar.gz
+        sha256: d9ba40ffc6733c6ce19ce52e3dcb92c354505a8c20f1da7538b10d6591ca2839
         strip-components: 1
         dest: antigravity
         only-arches:
