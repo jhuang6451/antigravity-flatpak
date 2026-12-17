@@ -42,6 +42,11 @@
   </provides>
 
   <releases>
+    <release version="2.41.3" date="2026-12-17">
+      <description>
+        <p>Upstream Antigravity version 2.41.3.</p>
+      </description>
+    </release>
     <release version="2.41.2" date="2026-12-16">
       <description>
         <p>Upstream Antigravity version 2.41.2.</p>
